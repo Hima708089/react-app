@@ -15,7 +15,7 @@ export default function App() {
 
   return (
     <main className="page">
-      <h1>Hello from my React app</h1>
+      <h1>Hello from my React app v1</h1>
       <p className="host">Served from {window.location.host}</p>
 
       <section>
